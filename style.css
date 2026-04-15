@@ -1,0 +1,108 @@
+body{
+  margin:15px;
+  font-family: Arial;
+  background: black;
+  color:white;
+}
+
+header{
+  display:flex;
+  justify-content: space-between;
+  padding:10px 40px;
+  background:black;
+  align-items: center;
+  height: 100pxS;
+}
+header img{
+   height: 100px;
+
+}
+
+.hero{
+  height:500px;
+  align-items:right;
+  padding-left:60px;
+  margin-bottom: 5%;
+  border-top: 3px solid gold;
+  border-bottom: 3px solid gold;
+  
+
+  background:
+  linear-gradient(to right,rgba(0,0,0,0.7)35%, rgba(0,0,0,0.1)),
+  url("background.jpg");
+
+  background-size:contain;
+  background-position: right center;
+  background-repeat: no-repeat;
+  
+}
+
+.hero h2{
+  font-size:60px;
+}
+
+.hero button{
+  background:gold !important;
+  border:none !important;
+  padding:10px 20px !important;
+  margin-top:10px !important;
+}
+
+
+
+.gold-btn{
+  background:gold;
+  border:none;
+  padding:8px 15px;
+  margin-top:10px;
+}
+
+#about, #contact{
+  text-align:center;
+  margin:50px 0;
+}
+
+.whatsapp{
+  background:green !important;
+  color:white !important;
+  padding:10px 20px !important;
+  border:none !important;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:black;
+}
+.product-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 200px;
+}
+.products h2{
+  text-align: center;
+}
+.product img{
+  height: 200px;
+  width: 200px;
+}
+.logo{
+  color: gold;
+  height: 100px;
+  width: 100px;
+}
+nav a{
+  color: gold;
+  margin: 0 15px;
+  font-weight: 500;
+}
+.hero p{
+  font-size: 30;
+}
+.gold-line{
+  height: 3px;
+  background: gold;
+  margin: 40px auto;
+  width: 100%;
+}
